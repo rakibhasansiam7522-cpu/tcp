@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: premium-bot-panel
+    env: python
+    plan: free
+    startCommand: python main.py
